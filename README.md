@@ -131,3 +131,5 @@ python -m pip install playwright==1.62.0
 python -m playwright install chromium
 python extensions/inventory/browser_smoke.py
 ```
+
+![Actual running inventory dashboard with calculated stock and reorder metrics](extensions/inventory/screenshot.png)
